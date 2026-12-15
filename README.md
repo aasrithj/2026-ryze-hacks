@@ -2,6 +2,10 @@
 
 This is the project repository for the 2026 Ryze Hacks Hackathon, involving the team members Aasrith Jangala (myself) and Koundinya Namuduri.
 
+# overview
+
+CalmWeb AI is an accessibility-focused browser extension designed to transform visually overwhelming websites into calmer, more readable, distraction-free learning environments. Built with the goal of supporting neurodivergent learners, CalmWeb AI combines artificial intelligence, natural language processing, and webpage analysis to make digital learning more accessible.
+
 # Tools, APIs, and AI models
 
 - **Platform and language:** Chrome Manifest V3, JavaScript, HTML, and CSS.
